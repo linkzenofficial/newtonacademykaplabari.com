@@ -1,0 +1,1459 @@
+{
+    "sections":  {
+                     "slider":  [
+
+                                ],
+                     "news":  [
+
+                              ],
+                     "gallery":  [
+
+                                 ],
+                     "testimonial":  [
+
+                                     ],
+                     "faq":  [
+
+                             ],
+                     "academic_results":  [
+
+                                          ],
+                     "principal":  {
+                                       "id":  1,
+                                       "page_title":  "Managing Director â¢ Newton Academy",
+                                       "name":  "Latifa Helena",
+                                       "qualification":  "",
+                                       "message":  "Managing Director\u0027s Message\r\n\r\nâTrue education is not merely the pursuit of marksâit is the awakening of curiosity, discipline, and compassion in every young mind.â\r\nAt Newton Academy and our Junior Section, we believe every child carries extraordinary potential waiting to be nurtured in a safe, inspiring, and disciplined environment. From foundational early learning in our Junior wing to higher secondary excellence in Science and Arts, our commitment remains steadfast: quality mentorship, modern academic rigor, and strong moral values.\r\n\r\nTogether with our dedicated faculty and supportive parents, we strive to shape confident, responsible citizens who will lead tomorrow with knowledge, integrity, and purpose.",
+                                       "photo_url":  null,
+                                       "meta_keyword":  "",
+                                       "meta_description":  ""
+                                   },
+                     "management_committee":  [
+
+                                              ],
+                     "contact":  {
+                                     "page_title":  "Contact Us",
+                                     "box_title":  "",
+                                     "box_description":  "",
+                                     "box_image_url":  null,
+                                     "form_title":  "Send Us a Message",
+                                     "address":  "Bartala, No.1.Kaplabari, Assam 781138",
+                                     "phone":  "7002927973",
+                                     "email":  "office@newtonacademykaplabari.com",
+                                     "submit_text":  "Send Message",
+                                     "map_iframe":  "",
+                                     "meta_keyword":  "",
+                                     "meta_description":  ""
+                                 },
+                     "admission":  {
+                                       "id":  null,
+                                       "title":  "Online Admission",
+                                       "description":  "",
+                                       "page_title":  "Online Admission",
+                                       "terms_conditions_title":  "",
+                                       "terms_conditions_description":  "",
+                                       "fee_elements":  null,
+                                       "application_form_name":  null,
+                                       "application_form_file":  null,
+                                       "application_form_url":  null,
+                                       "meta_keyword":  "",
+                                       "meta_description":  "",
+                                       "tenant_id":  8,
+                                       "classes":  [
+                                                       {
+                                                           "id":  82,
+                                                           "name":  "XII",
+                                                           "sections":  [
+                                                                            {
+                                                                                "id":  15,
+                                                                                "name":  "Assamese Medium (A)"
+                                                                            },
+                                                                            {
+                                                                                "id":  16,
+                                                                                "name":  "Assamese Medium (B)"
+                                                                            },
+                                                                            {
+                                                                                "id":  17,
+                                                                                "name":  "English Medium"
+                                                                            }
+                                                                        ]
+                                                       },
+                                                       {
+                                                           "id":  83,
+                                                           "name":  "XI",
+                                                           "sections":  [
+                                                                            {
+                                                                                "id":  15,
+                                                                                "name":  "Assamese Medium (A)"
+                                                                            },
+                                                                            {
+                                                                                "id":  16,
+                                                                                "name":  "Assamese Medium (B)"
+                                                                            },
+                                                                            {
+                                                                                "id":  17,
+                                                                                "name":  "English Medium"
+                                                                            }
+                                                                        ]
+                                                       },
+                                                       {
+                                                           "id":  84,
+                                                           "name":  "IX",
+                                                           "sections":  [
+                                                                            {
+                                                                                "id":  18,
+                                                                                "name":  "A"
+                                                                            }
+                                                                        ]
+                                                       },
+                                                       {
+                                                           "id":  85,
+                                                           "name":  "X",
+                                                           "sections":  [
+                                                                            {
+                                                                                "id":  18,
+                                                                                "name":  "A"
+                                                                            }
+                                                                        ]
+                                                       }
+                                                   ],
+                                       "categories":  [
+                                                          {
+                                                              "id":  14,
+                                                              "name":  "X"
+                                                          }
+                                                      ],
+                                       "student_fields":  [
+                                                              {
+                                                                  "id":  0,
+                                                                  "name":  "class_id",
+                                                                  "prefix":  "class_id",
+                                                                  "label":  "Class",
+                                                                  "field_type":  "select",
+                                                                  "section":  "academic",
+                                                                  "status":  1,
+                                                                  "required":  1,
+                                                                  "options":  [
+
+                                                                              ],
+                                                                  "sub_fields":  [
+
+                                                                                 ]
+                                                              },
+                                                              {
+                                                                  "id":  2,
+                                                                  "name":  "last_name",
+                                                                  "prefix":  "last_name",
+                                                                  "label":  "Last Name",
+                                                                  "field_type":  "text",
+                                                                  "section":  "student",
+                                                                  "status":  1,
+                                                                  "required":  0,
+                                                                  "options":  [
+
+                                                                              ],
+                                                                  "sub_fields":  [
+
+                                                                                 ]
+                                                              },
+                                                              {
+                                                                  "id":  3,
+                                                                  "name":  "gender",
+                                                                  "prefix":  "gender",
+                                                                  "label":  "Gender",
+                                                                  "field_type":  "select",
+                                                                  "section":  "student",
+                                                                  "status":  1,
+                                                                  "required":  1,
+                                                                  "options":  [
+                                                                                  "male",
+                                                                                  "female"
+                                                                              ],
+                                                                  "sub_fields":  [
+
+                                                                                 ]
+                                                              },
+                                                              {
+                                                                  "id":  4,
+                                                                  "name":  "birthday",
+                                                                  "prefix":  "birthday",
+                                                                  "label":  "Date of Birth",
+                                                                  "field_type":  "date",
+                                                                  "section":  "student",
+                                                                  "status":  1,
+                                                                  "required":  1,
+                                                                  "options":  [
+
+                                                                              ],
+                                                                  "sub_fields":  [
+
+                                                                                 ]
+                                                              },
+                                                              {
+                                                                  "id":  5,
+                                                                  "name":  "admission_date",
+                                                                  "prefix":  "admission_date",
+                                                                  "label":  "Admission Date",
+                                                                  "field_type":  "date",
+                                                                  "section":  "academic",
+                                                                  "status":  1,
+                                                                  "required":  1,
+                                                                  "options":  [
+
+                                                                              ],
+                                                                  "sub_fields":  [
+
+                                                                                 ]
+                                                              },
+                                                              {
+                                                                  "id":  6,
+                                                                  "name":  "category",
+                                                                  "prefix":  "category",
+                                                                  "label":  "Category",
+                                                                  "field_type":  "select",
+                                                                  "section":  "student",
+                                                                  "status":  1,
+                                                                  "required":  0,
+                                                                  "options":  [
+
+                                                                              ],
+                                                                  "sub_fields":  [
+
+                                                                                 ]
+                                                              },
+                                                              {
+                                                                  "id":  7,
+                                                                  "name":  "section",
+                                                                  "prefix":  "section",
+                                                                  "label":  "Section",
+                                                                  "field_type":  "select",
+                                                                  "section":  "academic",
+                                                                  "status":  1,
+                                                                  "required":  1,
+                                                                  "options":  [
+
+                                                                              ],
+                                                                  "sub_fields":  [
+
+                                                                                 ]
+                                                              },
+                                                              {
+                                                                  "id":  8,
+                                                                  "name":  "religion",
+                                                                  "prefix":  "religion",
+                                                                  "label":  "Religion",
+                                                                  "field_type":  "text",
+                                                                  "section":  "student",
+                                                                  "status":  1,
+                                                                  "required":  0,
+                                                                  "options":  [
+
+                                                                              ],
+                                                                  "sub_fields":  [
+
+                                                                                 ]
+                                                              },
+                                                              {
+                                                                  "id":  9,
+                                                                  "name":  "caste",
+                                                                  "prefix":  "caste",
+                                                                  "label":  "Caste",
+                                                                  "field_type":  "text",
+                                                                  "section":  "student",
+                                                                  "status":  1,
+                                                                  "required":  0,
+                                                                  "options":  [
+
+                                                                              ],
+                                                                  "sub_fields":  [
+
+                                                                                 ]
+                                                              },
+                                                              {
+                                                                  "id":  10,
+                                                                  "name":  "blood_group",
+                                                                  "prefix":  "blood_group",
+                                                                  "label":  "Blood Group",
+                                                                  "field_type":  "select",
+                                                                  "section":  "student",
+                                                                  "status":  1,
+                                                                  "required":  0,
+                                                                  "options":  [
+                                                                                  "A+",
+                                                                                  "A-",
+                                                                                  "B+",
+                                                                                  "B-",
+                                                                                  "O+",
+                                                                                  "O-",
+                                                                                  "AB+",
+                                                                                  "AB-"
+                                                                              ],
+                                                                  "sub_fields":  [
+
+                                                                                 ]
+                                                              },
+                                                              {
+                                                                  "id":  11,
+                                                                  "name":  "mother_tongue",
+                                                                  "prefix":  "mother_tongue",
+                                                                  "label":  "Mother Tongue",
+                                                                  "field_type":  "text",
+                                                                  "section":  "student",
+                                                                  "status":  1,
+                                                                  "required":  0,
+                                                                  "options":  [
+
+                                                                              ],
+                                                                  "sub_fields":  [
+
+                                                                                 ]
+                                                              },
+                                                              {
+                                                                  "id":  12,
+                                                                  "name":  "present_address",
+                                                                  "prefix":  "present_address",
+                                                                  "label":  "Present Address",
+                                                                  "field_type":  "textarea",
+                                                                  "section":  "student",
+                                                                  "status":  1,
+                                                                  "required":  1,
+                                                                  "options":  [
+
+                                                                              ],
+                                                                  "sub_fields":  [
+
+                                                                                 ]
+                                                              },
+                                                              {
+                                                                  "id":  13,
+                                                                  "name":  "permanent_address",
+                                                                  "prefix":  "permanent_address",
+                                                                  "label":  "Permanent Address",
+                                                                  "field_type":  "textarea",
+                                                                  "section":  "student",
+                                                                  "status":  1,
+                                                                  "required":  1,
+                                                                  "options":  [
+
+                                                                              ],
+                                                                  "sub_fields":  [
+
+                                                                                 ]
+                                                              },
+                                                              {
+                                                                  "id":  14,
+                                                                  "name":  "city",
+                                                                  "prefix":  "city",
+                                                                  "label":  "City",
+                                                                  "field_type":  "text",
+                                                                  "section":  "student",
+                                                                  "status":  1,
+                                                                  "required":  0,
+                                                                  "options":  [
+
+                                                                              ],
+                                                                  "sub_fields":  [
+
+                                                                                 ]
+                                                              },
+                                                              {
+                                                                  "id":  15,
+                                                                  "name":  "state",
+                                                                  "prefix":  "state",
+                                                                  "label":  "State",
+                                                                  "field_type":  "text",
+                                                                  "section":  "student",
+                                                                  "status":  1,
+                                                                  "required":  0,
+                                                                  "options":  [
+
+                                                                              ],
+                                                                  "sub_fields":  [
+
+                                                                                 ]
+                                                              },
+                                                              {
+                                                                  "id":  16,
+                                                                  "name":  "student_email",
+                                                                  "prefix":  "student_email",
+                                                                  "label":  "Student Email",
+                                                                  "field_type":  "email",
+                                                                  "section":  "student",
+                                                                  "status":  1,
+                                                                  "required":  0,
+                                                                  "options":  [
+
+                                                                              ],
+                                                                  "sub_fields":  [
+
+                                                                                 ]
+                                                              },
+                                                              {
+                                                                  "id":  17,
+                                                                  "name":  "student_mobile_no",
+                                                                  "prefix":  "student_mobile_no",
+                                                                  "label":  "Student Mobile No",
+                                                                  "field_type":  "tel",
+                                                                  "section":  "student",
+                                                                  "status":  1,
+                                                                  "required":  0,
+                                                                  "options":  [
+
+                                                                              ],
+                                                                  "sub_fields":  [
+
+                                                                                 ]
+                                                              },
+                                                              {
+                                                                  "id":  18,
+                                                                  "name":  "student_photo",
+                                                                  "prefix":  "student_photo",
+                                                                  "label":  "Student Photo",
+                                                                  "field_type":  "file",
+                                                                  "section":  "student",
+                                                                  "status":  1,
+                                                                  "required":  0,
+                                                                  "options":  [
+
+                                                                              ],
+                                                                  "sub_fields":  [
+
+                                                                                 ]
+                                                              },
+                                                              {
+                                                                  "id":  19,
+                                                                  "name":  "previous_school_details",
+                                                                  "prefix":  "previous_school_details",
+                                                                  "label":  "Previous School Details",
+                                                                  "field_type":  "group",
+                                                                  "section":  "academic",
+                                                                  "status":  1,
+                                                                  "required":  0,
+                                                                  "options":  [
+
+                                                                              ],
+                                                                  "sub_fields":  [
+                                                                                     "school_name",
+                                                                                     "qualification",
+                                                                                     "previous_remarks"
+                                                                                 ]
+                                                              },
+                                                              {
+                                                                  "id":  20,
+                                                                  "name":  "guardian_name",
+                                                                  "prefix":  "guardian_name",
+                                                                  "label":  "Guardian Name",
+                                                                  "field_type":  "text",
+                                                                  "section":  "guardian",
+                                                                  "status":  1,
+                                                                  "required":  1,
+                                                                  "options":  [
+
+                                                                              ],
+                                                                  "sub_fields":  [
+
+                                                                                 ]
+                                                              },
+                                                              {
+                                                                  "id":  21,
+                                                                  "name":  "guardian_relation",
+                                                                  "prefix":  "guardian_relation",
+                                                                  "label":  "Guardian Relation",
+                                                                  "field_type":  "text",
+                                                                  "section":  "guardian",
+                                                                  "status":  1,
+                                                                  "required":  1,
+                                                                  "options":  [
+
+                                                                              ],
+                                                                  "sub_fields":  [
+
+                                                                                 ]
+                                                              },
+                                                              {
+                                                                  "id":  22,
+                                                                  "name":  "father_name",
+                                                                  "prefix":  "father_name",
+                                                                  "label":  "Father Name",
+                                                                  "field_type":  "text",
+                                                                  "section":  "guardian",
+                                                                  "status":  1,
+                                                                  "required":  1,
+                                                                  "options":  [
+
+                                                                              ],
+                                                                  "sub_fields":  [
+
+                                                                                 ]
+                                                              },
+                                                              {
+                                                                  "id":  23,
+                                                                  "name":  "mother_name",
+                                                                  "prefix":  "mother_name",
+                                                                  "label":  "Mother Name",
+                                                                  "field_type":  "text",
+                                                                  "section":  "guardian",
+                                                                  "status":  1,
+                                                                  "required":  0,
+                                                                  "options":  [
+
+                                                                              ],
+                                                                  "sub_fields":  [
+
+                                                                                 ]
+                                                              },
+                                                              {
+                                                                  "id":  24,
+                                                                  "name":  "guardian_occupation",
+                                                                  "prefix":  "guardian_occupation",
+                                                                  "label":  "Guardian Occupation",
+                                                                  "field_type":  "text",
+                                                                  "section":  "guardian",
+                                                                  "status":  1,
+                                                                  "required":  0,
+                                                                  "options":  [
+
+                                                                              ],
+                                                                  "sub_fields":  [
+
+                                                                                 ]
+                                                              },
+                                                              {
+                                                                  "id":  25,
+                                                                  "name":  "guardian_income",
+                                                                  "prefix":  "guardian_income",
+                                                                  "label":  "Guardian Income",
+                                                                  "field_type":  "text",
+                                                                  "section":  "guardian",
+                                                                  "status":  1,
+                                                                  "required":  0,
+                                                                  "options":  [
+
+                                                                              ],
+                                                                  "sub_fields":  [
+
+                                                                                 ]
+                                                              },
+                                                              {
+                                                                  "id":  26,
+                                                                  "name":  "guardian_education",
+                                                                  "prefix":  "guardian_education",
+                                                                  "label":  "Guardian Education",
+                                                                  "field_type":  "text",
+                                                                  "section":  "guardian",
+                                                                  "status":  1,
+                                                                  "required":  0,
+                                                                  "options":  [
+
+                                                                              ],
+                                                                  "sub_fields":  [
+
+                                                                                 ]
+                                                              },
+                                                              {
+                                                                  "id":  27,
+                                                                  "name":  "guardian_email",
+                                                                  "prefix":  "guardian_email",
+                                                                  "label":  "Guardian Email",
+                                                                  "field_type":  "email",
+                                                                  "section":  "guardian",
+                                                                  "status":  1,
+                                                                  "required":  0,
+                                                                  "options":  [
+
+                                                                              ],
+                                                                  "sub_fields":  [
+
+                                                                                 ]
+                                                              },
+                                                              {
+                                                                  "id":  28,
+                                                                  "name":  "guardian_mobile_no",
+                                                                  "prefix":  "guardian_mobile_no",
+                                                                  "label":  "Guardian Mobile No",
+                                                                  "field_type":  "tel",
+                                                                  "section":  "guardian",
+                                                                  "status":  1,
+                                                                  "required":  1,
+                                                                  "options":  [
+
+                                                                              ],
+                                                                  "sub_fields":  [
+
+                                                                                 ]
+                                                              },
+                                                              {
+                                                                  "id":  29,
+                                                                  "name":  "guardian_address",
+                                                                  "prefix":  "guardian_address",
+                                                                  "label":  "Guardian Address",
+                                                                  "field_type":  "textarea",
+                                                                  "section":  "guardian",
+                                                                  "status":  1,
+                                                                  "required":  0,
+                                                                  "options":  [
+
+                                                                              ],
+                                                                  "sub_fields":  [
+
+                                                                                 ]
+                                                              },
+                                                              {
+                                                                  "id":  30,
+                                                                  "name":  "guardian_photo",
+                                                                  "prefix":  "guardian_photo",
+                                                                  "label":  "Guardian Photo",
+                                                                  "field_type":  "file",
+                                                                  "section":  "guardian",
+                                                                  "status":  1,
+                                                                  "required":  0,
+                                                                  "options":  [
+
+                                                                              ],
+                                                                  "sub_fields":  [
+
+                                                                                 ]
+                                                              },
+                                                              {
+                                                                  "id":  31,
+                                                                  "name":  "upload_documents",
+                                                                  "prefix":  "upload_documents",
+                                                                  "label":  "Upload Documents",
+                                                                  "field_type":  "file",
+                                                                  "section":  "documents",
+                                                                  "status":  1,
+                                                                  "required":  1,
+                                                                  "options":  [
+
+                                                                              ],
+                                                                  "sub_fields":  [
+
+                                                                                 ]
+                                                              },
+                                                              {
+                                                                  "id":  32,
+                                                                  "name":  "guardian_city",
+                                                                  "prefix":  "guardian_city",
+                                                                  "label":  "Guardian City",
+                                                                  "field_type":  "text",
+                                                                  "section":  "guardian",
+                                                                  "status":  1,
+                                                                  "required":  0,
+                                                                  "options":  [
+
+                                                                              ],
+                                                                  "sub_fields":  [
+
+                                                                                 ]
+                                                              },
+                                                              {
+                                                                  "id":  33,
+                                                                  "name":  "guardian_state",
+                                                                  "prefix":  "guardian_state",
+                                                                  "label":  "Guardian State",
+                                                                  "field_type":  "text",
+                                                                  "section":  "guardian",
+                                                                  "status":  1,
+                                                                  "required":  0,
+                                                                  "options":  [
+
+                                                                              ],
+                                                                  "sub_fields":  [
+
+                                                                                 ]
+                                                              },
+                                                              {
+                                                                  "id":  34,
+                                                                  "name":  "first_name",
+                                                                  "prefix":  "first_name",
+                                                                  "label":  "First Name",
+                                                                  "field_type":  "text",
+                                                                  "section":  "student",
+                                                                  "status":  1,
+                                                                  "required":  1,
+                                                                  "options":  [
+
+                                                                              ],
+                                                                  "sub_fields":  [
+
+                                                                                 ]
+                                                              }
+                                                          ],
+                                       "custom_fields":  [
+
+                                                         ]
+                                   },
+                     "teachers":  {
+                                      "page_settings":  null,
+                                      "roles":  [
+                                                    {
+                                                        "id":  2,
+                                                        "name":  "Admin",
+                                                        "prefix":  "admin"
+                                                    },
+                                                    {
+                                                        "id":  3,
+                                                        "name":  "Teacher",
+                                                        "prefix":  "teacher"
+                                                    },
+                                                    {
+                                                        "id":  4,
+                                                        "name":  "Accountant",
+                                                        "prefix":  "accountant"
+                                                    },
+                                                    {
+                                                        "id":  8,
+                                                        "name":  "Receptionist",
+                                                        "prefix":  "receptionist"
+                                                    }
+                                                ],
+                                      "teachers":  [
+                                                       {
+                                                           "id":  99,
+                                                           "staff_id":  "63266fc",
+                                                           "name":  "JESHMINA YEASMIN",
+                                                           "department":  56,
+                                                           "qualification":  "M.A",
+                                                           "experience_details":  "",
+                                                           "total_experience":  "",
+                                                           "designation":  36,
+                                                           "joining_date":  "2024-01-11",
+                                                           "birthday":  "2000-10-10",
+                                                           "sex":  "",
+                                                           "religion":  "",
+                                                           "blood_group":  "",
+                                                           "present_address":  "KANDBARI",
+                                                           "permanent_address":  "KANDBARI",
+                                                           "mobileno":  "6003075204",
+                                                           "email":  "jeshmina1010@gmail.com",
+                                                           "salary_template_id":  0,
+                                                           "tenant_id":  8,
+                                                           "qr_code":  "ZS05MQ",
+                                                           "legacy_staff_id":  91,
+                                                           "facebook_url":  "",
+                                                           "linkedin_url":  "",
+                                                           "twitter_url":  "",
+                                                           "basic_salary":  "0.00",
+                                                           "created_at":  "2024-10-20 23:56:37",
+                                                           "updated_at":  null,
+                                                           "deleted_at":  null,
+                                                           "role_id":  3,
+                                                           "designation_name":  "Ass. Teacher",
+                                                           "department_name":  "ENGLISH",
+                                                           "role_name":  "Teacher",
+                                                           "role_prefix":  "teacher",
+                                                           "photo_url":  "/cms-sync/media/uploads/images/staff/0c5a17dc6b7ff8df92acf6b33ab0e2d9.jpg"
+                                                       },
+                                                       {
+                                                           "id":  100,
+                                                           "staff_id":  "ac405be",
+                                                           "name":  "DHRUBA JYOTI DEKA",
+                                                           "department":  59,
+                                                           "qualification":  "MSC CHEMISTRY, BED",
+                                                           "experience_details":  "",
+                                                           "total_experience":  "",
+                                                           "designation":  36,
+                                                           "joining_date":  "2024-01-14",
+                                                           "birthday":  "1998-11-28",
+                                                           "sex":  "",
+                                                           "religion":  "",
+                                                           "blood_group":  "",
+                                                           "present_address":  "GHOGRAPAR",
+                                                           "permanent_address":  "GHOGRAPAR",
+                                                           "mobileno":  "8638034891",
+                                                           "email":  "dhrubakashyap@36gmail.com",
+                                                           "salary_template_id":  0,
+                                                           "tenant_id":  8,
+                                                           "qr_code":  "ZS05NA",
+                                                           "legacy_staff_id":  94,
+                                                           "facebook_url":  "",
+                                                           "linkedin_url":  "",
+                                                           "twitter_url":  "",
+                                                           "basic_salary":  "0.00",
+                                                           "created_at":  "2024-10-20 23:56:38",
+                                                           "updated_at":  null,
+                                                           "deleted_at":  null,
+                                                           "role_id":  3,
+                                                           "designation_name":  "Ass. Teacher",
+                                                           "department_name":  "CHEMISTRY",
+                                                           "role_name":  "Teacher",
+                                                           "role_prefix":  "teacher",
+                                                           "photo_url":  "/cms-sync/media/uploads/images/staff/cf1dc62bb00405fb3d98f3bbd7cd6059.png"
+                                                       },
+                                                       {
+                                                           "id":  101,
+                                                           "staff_id":  "f344e32",
+                                                           "name":  "SADDAM HUSSAIN",
+                                                           "department":  54,
+                                                           "qualification":  "DIPLOMA IN PHARMACY",
+                                                           "experience_details":  "",
+                                                           "total_experience":  "",
+                                                           "designation":  35,
+                                                           "joining_date":  "2024-01-15",
+                                                           "birthday":  "1998-06-11",
+                                                           "sex":  "",
+                                                           "religion":  "",
+                                                           "blood_group":  "",
+                                                           "present_address":  "KANDHBARI",
+                                                           "permanent_address":  "KANDHBARI",
+                                                           "mobileno":  "8638545719",
+                                                           "email":  "saddamhussain5550777@gmail.com",
+                                                           "salary_template_id":  0,
+                                                           "tenant_id":  8,
+                                                           "qr_code":  "ZS05NQ",
+                                                           "legacy_staff_id":  95,
+                                                           "facebook_url":  "",
+                                                           "linkedin_url":  "",
+                                                           "twitter_url":  "",
+                                                           "basic_salary":  "0.00",
+                                                           "created_at":  "2024-10-20 23:56:38",
+                                                           "updated_at":  null,
+                                                           "deleted_at":  null,
+                                                           "role_id":  8,
+                                                           "designation_name":  "Admin",
+                                                           "department_name":  "Accountant",
+                                                           "role_name":  "Receptionist",
+                                                           "role_prefix":  "receptionist",
+                                                           "photo_url":  "/cms-sync/media/uploads/images/staff/519ffb7aae9798a6b8f0157d37ebb776.png"
+                                                       },
+                                                       {
+                                                           "id":  102,
+                                                           "staff_id":  "bd66c18",
+                                                           "name":  "WAZUDDIN ALI AHMED",
+                                                           "department":  57,
+                                                           "qualification":  "B.A",
+                                                           "experience_details":  "",
+                                                           "total_experience":  "",
+                                                           "designation":  36,
+                                                           "joining_date":  "2024-01-16",
+                                                           "birthday":  "1962-02-01",
+                                                           "sex":  "",
+                                                           "religion":  "",
+                                                           "blood_group":  "",
+                                                           "present_address":  "NO.4 BARTALA",
+                                                           "permanent_address":  "NO.4 BARTALA",
+                                                           "mobileno":  "8471887122",
+                                                           "email":  "wazuddinaliahmed2021@gmail.com",
+                                                           "salary_template_id":  0,
+                                                           "tenant_id":  8,
+                                                           "qr_code":  "ZS05Ng",
+                                                           "legacy_staff_id":  96,
+                                                           "facebook_url":  "",
+                                                           "linkedin_url":  "",
+                                                           "twitter_url":  "",
+                                                           "basic_salary":  "0.00",
+                                                           "created_at":  "2024-10-20 23:56:38",
+                                                           "updated_at":  null,
+                                                           "deleted_at":  null,
+                                                           "role_id":  3,
+                                                           "designation_name":  "Ass. Teacher",
+                                                           "department_name":  "ASSAMESE",
+                                                           "role_name":  "Teacher",
+                                                           "role_prefix":  "teacher",
+                                                           "photo_url":  "/cms-sync/media/uploads/images/staff/3411117d0ab29043e20c98b8ac860664.png"
+                                                       },
+                                                       {
+                                                           "id":  103,
+                                                           "staff_id":  "08f4a9f",
+                                                           "name":  "SOFIQUL ISLAM",
+                                                           "department":  54,
+                                                           "qualification":  "BA",
+                                                           "experience_details":  "",
+                                                           "total_experience":  "",
+                                                           "designation":  35,
+                                                           "joining_date":  "2024-01-17",
+                                                           "birthday":  "1998-04-01",
+                                                           "sex":  "",
+                                                           "religion":  "",
+                                                           "blood_group":  "",
+                                                           "present_address":  "KALDI",
+                                                           "permanent_address":  "KALDI",
+                                                           "mobileno":  "6901741045",
+                                                           "email":  "shofikekhan730@gmail.com",
+                                                           "salary_template_id":  0,
+                                                           "tenant_id":  8,
+                                                           "qr_code":  "ZS05Nw",
+                                                           "legacy_staff_id":  97,
+                                                           "facebook_url":  "",
+                                                           "linkedin_url":  "",
+                                                           "twitter_url":  "",
+                                                           "basic_salary":  "0.00",
+                                                           "created_at":  "2024-10-20 23:56:38",
+                                                           "updated_at":  null,
+                                                           "deleted_at":  null,
+                                                           "role_id":  8,
+                                                           "designation_name":  "Admin",
+                                                           "department_name":  "Accountant",
+                                                           "role_name":  "Receptionist",
+                                                           "role_prefix":  "receptionist",
+                                                           "photo_url":  "/cms-sync/media/uploads/images/staff/3b87917f530f18ea46c742ccea79e3be.png"
+                                                       },
+                                                       {
+                                                           "id":  104,
+                                                           "staff_id":  "744bbb1",
+                                                           "name":  "TILAK BARUAH",
+                                                           "department":  57,
+                                                           "qualification":  "M.A",
+                                                           "experience_details":  "",
+                                                           "total_experience":  "",
+                                                           "designation":  36,
+                                                           "joining_date":  "2024-01-18",
+                                                           "birthday":  "1969-10-01",
+                                                           "sex":  "",
+                                                           "religion":  "",
+                                                           "blood_group":  "",
+                                                           "present_address":  "TARMATHA",
+                                                           "permanent_address":  "TARMATHA",
+                                                           "mobileno":  "9864866747",
+                                                           "email":  "dudhhayuh1235@gmail.com",
+                                                           "salary_template_id":  0,
+                                                           "tenant_id":  8,
+                                                           "qr_code":  "ZS05OA",
+                                                           "legacy_staff_id":  98,
+                                                           "facebook_url":  "",
+                                                           "linkedin_url":  "",
+                                                           "twitter_url":  "",
+                                                           "basic_salary":  "0.00",
+                                                           "created_at":  "2024-10-20 23:56:38",
+                                                           "updated_at":  null,
+                                                           "deleted_at":  null,
+                                                           "role_id":  3,
+                                                           "designation_name":  "Ass. Teacher",
+                                                           "department_name":  "ASSAMESE",
+                                                           "role_name":  "Teacher",
+                                                           "role_prefix":  "teacher",
+                                                           "photo_url":  "/cms-sync/media/uploads/images/staff/2cda45d916fe52eaeacd1815e23e29de.png"
+                                                       },
+                                                       {
+                                                           "id":  106,
+                                                           "staff_id":  "a6cb9cb",
+                                                           "name":  "MONJOY ALI AHMED",
+                                                           "department":  64,
+                                                           "qualification":  "BA",
+                                                           "experience_details":  "",
+                                                           "total_experience":  "",
+                                                           "designation":  36,
+                                                           "joining_date":  "2024-01-24",
+                                                           "birthday":  "1981-01-01",
+                                                           "sex":  "",
+                                                           "religion":  "",
+                                                           "blood_group":  "",
+                                                           "present_address":  "BAMUNBARI",
+                                                           "permanent_address":  "BAMUNBARI",
+                                                           "mobileno":  "9678335065",
+                                                           "email":  "monjoy123@gmail.com",
+                                                           "salary_template_id":  0,
+                                                           "tenant_id":  8,
+                                                           "qr_code":  "ZS0xMDM",
+                                                           "legacy_staff_id":  103,
+                                                           "facebook_url":  "",
+                                                           "linkedin_url":  "",
+                                                           "twitter_url":  "",
+                                                           "basic_salary":  "0.00",
+                                                           "created_at":  "2024-10-20 23:56:38",
+                                                           "updated_at":  null,
+                                                           "deleted_at":  null,
+                                                           "role_id":  3,
+                                                           "designation_name":  "Ass. Teacher",
+                                                           "department_name":  "MUSIC",
+                                                           "role_name":  "Teacher",
+                                                           "role_prefix":  "teacher",
+                                                           "photo_url":  "/cms-sync/media/uploads/images/staff/bd4d0812dc9d0ac8ec5f0f1118a1b68a.JPG"
+                                                       },
+                                                       {
+                                                           "id":  107,
+                                                           "staff_id":  "35334b4",
+                                                           "name":  "MOKLEJA KHATUN",
+                                                           "department":  65,
+                                                           "qualification":  "HSLC",
+                                                           "experience_details":  "",
+                                                           "total_experience":  "",
+                                                           "designation":  39,
+                                                           "joining_date":  "2024-01-25",
+                                                           "birthday":  "1997-01-01",
+                                                           "sex":  "",
+                                                           "religion":  "",
+                                                           "blood_group":  "",
+                                                           "present_address":  "NO.1 KAPLABARI",
+                                                           "permanent_address":  "NO.1 KAPLABARI",
+                                                           "mobileno":  "9126637024",
+                                                           "email":  "fyeufjyrd@gmail.com",
+                                                           "salary_template_id":  0,
+                                                           "tenant_id":  8,
+                                                           "qr_code":  "ZS0xMDQ",
+                                                           "legacy_staff_id":  104,
+                                                           "facebook_url":  "",
+                                                           "linkedin_url":  "",
+                                                           "twitter_url":  "",
+                                                           "basic_salary":  "0.00",
+                                                           "created_at":  "2024-10-20 23:56:38",
+                                                           "updated_at":  null,
+                                                           "deleted_at":  null,
+                                                           "role_id":  3,
+                                                           "designation_name":  "4 GATE",
+                                                           "department_name":  "4 GATE",
+                                                           "role_name":  "Teacher",
+                                                           "role_prefix":  "teacher",
+                                                           "photo_url":  "/cms-sync/media/uploads/images/staff/0bd38f8d73227aa596a057514299d3dc.png"
+                                                       },
+                                                       {
+                                                           "id":  109,
+                                                           "staff_id":  "5a407c9",
+                                                           "name":  "Newton QR",
+                                                           "department":  54,
+                                                           "qualification":  "xx",
+                                                           "experience_details":  "",
+                                                           "total_experience":  "",
+                                                           "designation":  36,
+                                                           "joining_date":  "2024-11-04",
+                                                           "birthday":  null,
+                                                           "sex":  "",
+                                                           "religion":  "",
+                                                           "blood_group":  "",
+                                                           "present_address":  "xx",
+                                                           "permanent_address":  "",
+                                                           "mobileno":  "12345",
+                                                           "email":  "demo@gmail.com",
+                                                           "salary_template_id":  0,
+                                                           "tenant_id":  8,
+                                                           "qr_code":  "ZS0xNTA",
+                                                           "legacy_staff_id":  150,
+                                                           "facebook_url":  "",
+                                                           "linkedin_url":  "",
+                                                           "twitter_url":  "",
+                                                           "basic_salary":  "0.00",
+                                                           "created_at":  "2024-11-04 23:35:10",
+                                                           "updated_at":  null,
+                                                           "deleted_at":  null,
+                                                           "role_id":  8,
+                                                           "designation_name":  "Ass. Teacher",
+                                                           "department_name":  "Accountant",
+                                                           "role_name":  "Receptionist",
+                                                           "role_prefix":  "receptionist",
+                                                           "photo_url":  "https://api.nextvalley.in/uploads/images/staff/defualt.png"
+                                                       },
+                                                       {
+                                                           "id":  110,
+                                                           "staff_id":  "e18f46a",
+                                                           "name":  "LACKYMA KHATUN",
+                                                           "department":  54,
+                                                           "qualification":  "B.A",
+                                                           "experience_details":  "",
+                                                           "total_experience":  "",
+                                                           "designation":  37,
+                                                           "joining_date":  "2024-12-03",
+                                                           "birthday":  null,
+                                                           "sex":  "female",
+                                                           "religion":  "",
+                                                           "blood_group":  "",
+                                                           "present_address":  "Kaldi",
+                                                           "permanent_address":  "Kaldi",
+                                                           "mobileno":  "8638827957",
+                                                           "email":  "khatunlackyma@gmail.com",
+                                                           "salary_template_id":  0,
+                                                           "tenant_id":  8,
+                                                           "qr_code":  "ZS0yNjM",
+                                                           "legacy_staff_id":  263,
+                                                           "facebook_url":  "",
+                                                           "linkedin_url":  "",
+                                                           "twitter_url":  "",
+                                                           "basic_salary":  "0.00",
+                                                           "created_at":  "2025-02-07 11:22:45",
+                                                           "updated_at":  null,
+                                                           "deleted_at":  null,
+                                                           "role_id":  4,
+                                                           "designation_name":  "Accountant",
+                                                           "department_name":  "Accountant",
+                                                           "role_name":  "Accountant",
+                                                           "role_prefix":  "accountant",
+                                                           "photo_url":  "/cms-sync/media/uploads/images/staff/e82e50987868cf2b061ab392972cd97d.png"
+                                                       },
+                                                       {
+                                                           "id":  111,
+                                                           "staff_id":  "b1aa0d2",
+                                                           "name":  "Newton Care",
+                                                           "department":  53,
+                                                           "qualification":  "X",
+                                                           "experience_details":  "",
+                                                           "total_experience":  "",
+                                                           "designation":  35,
+                                                           "joining_date":  "2025-02-08",
+                                                           "birthday":  null,
+                                                           "sex":  "male",
+                                                           "religion":  "",
+                                                           "blood_group":  "",
+                                                           "present_address":  "xx",
+                                                           "permanent_address":  "",
+                                                           "mobileno":  "37594040",
+                                                           "email":  "demo@gmail.com",
+                                                           "salary_template_id":  0,
+                                                           "tenant_id":  8,
+                                                           "qr_code":  "ZS0yNjY",
+                                                           "legacy_staff_id":  266,
+                                                           "facebook_url":  "",
+                                                           "linkedin_url":  "",
+                                                           "twitter_url":  "",
+                                                           "basic_salary":  "0.00",
+                                                           "created_at":  "2025-02-08 13:03:43",
+                                                           "updated_at":  "2026-12-13 19:21:35",
+                                                           "deleted_at":  null,
+                                                           "role_id":  2,
+                                                           "designation_name":  "Admin",
+                                                           "department_name":  "Admin",
+                                                           "role_name":  "Admin",
+                                                           "role_prefix":  "admin",
+                                                           "photo_url":  "https://api.nextvalley.in/uploads/images/staff/defualt.png"
+                                                       },
+                                                       {
+                                                           "id":  113,
+                                                           "staff_id":  "81c57d8",
+                                                           "name":  "Nurul Amin",
+                                                           "department":  53,
+                                                           "qualification":  "Xx",
+                                                           "experience_details":  "",
+                                                           "total_experience":  "",
+                                                           "designation":  35,
+                                                           "joining_date":  "2025-02-09",
+                                                           "birthday":  null,
+                                                           "sex":  "",
+                                                           "religion":  "",
+                                                           "blood_group":  "",
+                                                           "present_address":  "Xxx",
+                                                           "permanent_address":  "",
+                                                           "mobileno":  "7002927973",
+                                                           "email":  "Demo@gmail.com",
+                                                           "salary_template_id":  0,
+                                                           "tenant_id":  8,
+                                                           "qr_code":  "ZS0yNzA",
+                                                           "legacy_staff_id":  270,
+                                                           "facebook_url":  "",
+                                                           "linkedin_url":  "",
+                                                           "twitter_url":  "",
+                                                           "basic_salary":  "0.00",
+                                                           "created_at":  "2025-02-09 13:25:04",
+                                                           "updated_at":  null,
+                                                           "deleted_at":  null,
+                                                           "role_id":  2,
+                                                           "designation_name":  "Admin",
+                                                           "department_name":  "Admin",
+                                                           "role_name":  "Admin",
+                                                           "role_prefix":  "admin",
+                                                           "photo_url":  "https://api.nextvalley.in/uploads/images/staff/defualt.png"
+                                                       },
+                                                       {
+                                                           "id":  114,
+                                                           "staff_id":  "dcc3831",
+                                                           "name":  "ELIAS AHMED",
+                                                           "department":  66,
+                                                           "qualification":  "B.A, PGDCA, NSEIT.",
+                                                           "experience_details":  "",
+                                                           "total_experience":  "",
+                                                           "designation":  40,
+                                                           "joining_date":  "2025-04-28",
+                                                           "birthday":  null,
+                                                           "sex":  "male",
+                                                           "religion":  "",
+                                                           "blood_group":  "",
+                                                           "present_address":  "No. 2 Larkuchi",
+                                                           "permanent_address":  "",
+                                                           "mobileno":  "8638751125",
+                                                           "email":  "eliasahmed275@gmail.com",
+                                                           "salary_template_id":  0,
+                                                           "tenant_id":  8,
+                                                           "qr_code":  "ZS00MjU",
+                                                           "legacy_staff_id":  425,
+                                                           "facebook_url":  "",
+                                                           "linkedin_url":  "",
+                                                           "twitter_url":  "",
+                                                           "basic_salary":  "0.00",
+                                                           "created_at":  "2025-04-28 11:44:34",
+                                                           "updated_at":  null,
+                                                           "deleted_at":  null,
+                                                           "role_id":  8,
+                                                           "designation_name":  "Principal",
+                                                           "department_name":  "Principal",
+                                                           "role_name":  "Receptionist",
+                                                           "role_prefix":  "receptionist",
+                                                           "photo_url":  "https://api.nextvalley.in/uploads/images/staff/defualt.png"
+                                                       },
+                                                       {
+                                                           "id":  117,
+                                                           "staff_id":  "2df1f10",
+                                                           "name":  "Abdus Sajid",
+                                                           "department":  56,
+                                                           "qualification":  "MA(Eng.Hons)",
+                                                           "experience_details":  "1Year",
+                                                           "total_experience":  "",
+                                                           "designation":  36,
+                                                           "joining_date":  "2025-04-20",
+                                                           "birthday":  "1999-09-17",
+                                                           "sex":  "male",
+                                                           "religion":  "Islam",
+                                                           "blood_group":  "B+",
+                                                           "present_address":  "Vill: No.1 Kaplabari P.O: Kaplabari P.S: Mukalmua Dist: Nalbari(Assam)",
+                                                           "permanent_address":  "Vill: No.1 Kaplabari P.O: Kaplabari P.S: Mukalmua Dist: Nalbari(Assam)",
+                                                           "mobileno":  "8638790152",
+                                                           "email":  "abdussajid61@gmail.com",
+                                                           "salary_template_id":  0,
+                                                           "tenant_id":  8,
+                                                           "qr_code":  "ZS01OTU",
+                                                           "legacy_staff_id":  595,
+                                                           "facebook_url":  "",
+                                                           "linkedin_url":  "",
+                                                           "twitter_url":  "",
+                                                           "basic_salary":  "0.00",
+                                                           "created_at":  "2025-07-03 10:29:45",
+                                                           "updated_at":  null,
+                                                           "deleted_at":  null,
+                                                           "role_id":  3,
+                                                           "designation_name":  "Ass. Teacher",
+                                                           "department_name":  "ENGLISH",
+                                                           "role_name":  "Teacher",
+                                                           "role_prefix":  "teacher",
+                                                           "photo_url":  "/cms-sync/media/uploads/images/staff/0fe33b27466f7168c1edfbdde8d65f04.jpg"
+                                                       },
+                                                       {
+                                                           "id":  118,
+                                                           "staff_id":  "6be30d8",
+                                                           "name":  "Munna Ahmed",
+                                                           "department":  58,
+                                                           "qualification":  "M.Sc, B.Ed",
+                                                           "experience_details":  "5 Year\u0027s ",
+                                                           "total_experience":  "5 Year\u0027s ",
+                                                           "designation":  36,
+                                                           "joining_date":  "2025-06-01",
+                                                           "birthday":  "1996-09-01",
+                                                           "sex":  "male",
+                                                           "religion":  "Islam",
+                                                           "blood_group":  "B+",
+                                                           "present_address":  "Vill: Kardoitola P.O: Bhadar P.S: Nalbari Pin: 781334",
+                                                           "permanent_address":  "Vill: Kardoitola P.O: Bhadar P.S: Nalbari Pin: 781334",
+                                                           "mobileno":  "8638326481",
+                                                           "email":  "mahmednlb8011@gmail.com",
+                                                           "salary_template_id":  0,
+                                                           "tenant_id":  8,
+                                                           "qr_code":  "ZS02MDE",
+                                                           "legacy_staff_id":  601,
+                                                           "facebook_url":  "",
+                                                           "linkedin_url":  "",
+                                                           "twitter_url":  "",
+                                                           "basic_salary":  "0.00",
+                                                           "created_at":  "2025-07-04 12:12:02",
+                                                           "updated_at":  null,
+                                                           "deleted_at":  null,
+                                                           "role_id":  3,
+                                                           "designation_name":  "Ass. Teacher",
+                                                           "department_name":  "PHYSICS",
+                                                           "role_name":  "Teacher",
+                                                           "role_prefix":  "teacher",
+                                                           "photo_url":  "/cms-sync/media/uploads/images/staff/65f168c54a3a2bc20f21f281565908b9.jpg"
+                                                       },
+                                                       {
+                                                           "id":  119,
+                                                           "staff_id":  "82af559",
+                                                           "name":  "Shahjamal Hoque",
+                                                           "department":  60,
+                                                           "qualification":  "B.Sc, MA",
+                                                           "experience_details":  "",
+                                                           "total_experience":  "",
+                                                           "designation":  36,
+                                                           "joining_date":  "2025-05-01",
+                                                           "birthday":  "1995-01-01",
+                                                           "sex":  "male",
+                                                           "religion":  "Islam",
+                                                           "blood_group":  "",
+                                                           "present_address":  "",
+                                                           "permanent_address":  "",
+                                                           "mobileno":  "7002830226",
+                                                           "email":  "shahjamalhaque77@gmail.com",
+                                                           "salary_template_id":  0,
+                                                           "tenant_id":  8,
+                                                           "qr_code":  "ZS02MzE",
+                                                           "legacy_staff_id":  631,
+                                                           "facebook_url":  "",
+                                                           "linkedin_url":  "",
+                                                           "twitter_url":  "",
+                                                           "basic_salary":  "0.00",
+                                                           "created_at":  "2025-08-01 11:18:01",
+                                                           "updated_at":  null,
+                                                           "deleted_at":  null,
+                                                           "role_id":  3,
+                                                           "designation_name":  "Ass. Teacher",
+                                                           "department_name":  "MATHEMATICS",
+                                                           "role_name":  "Teacher",
+                                                           "role_prefix":  "teacher",
+                                                           "photo_url":  "/cms-sync/media/uploads/images/staff/c06c459b068ee0aef1394f05fa54991f.jpg"
+                                                       },
+                                                       {
+                                                           "id":  120,
+                                                           "staff_id":  "905dddb",
+                                                           "name":  "Sheikh Hasina Parbin",
+                                                           "department":  63,
+                                                           "qualification":  "MA.Bed",
+                                                           "experience_details":  "",
+                                                           "total_experience":  "",
+                                                           "designation":  36,
+                                                           "joining_date":  "2025-05-20",
+                                                           "birthday":  "1999-02-05",
+                                                           "sex":  "female",
+                                                           "religion":  "ISLAM",
+                                                           "blood_group":  "",
+                                                           "present_address":  "",
+                                                           "permanent_address":  "",
+                                                           "mobileno":  "6000096530",
+                                                           "email":  "sheikhhasinaparbin6530@gmail.com",
+                                                           "salary_template_id":  0,
+                                                           "tenant_id":  8,
+                                                           "qr_code":  "ZS02OTE",
+                                                           "legacy_staff_id":  691,
+                                                           "facebook_url":  "",
+                                                           "linkedin_url":  "",
+                                                           "twitter_url":  "",
+                                                           "basic_salary":  "0.00",
+                                                           "created_at":  "2025-09-11 11:47:56",
+                                                           "updated_at":  null,
+                                                           "deleted_at":  null,
+                                                           "role_id":  3,
+                                                           "designation_name":  "Ass. Teacher",
+                                                           "department_name":  "ANTHROPOLOGY",
+                                                           "role_name":  "Teacher",
+                                                           "role_prefix":  "teacher",
+                                                           "photo_url":  "/cms-sync/media/uploads/images/staff/4c8e2a00a1dfb3d0323e7d809cf6b340.jpg"
+                                                       }
+                                                   ]
+                                  },
+                     "teacher_departments":  [
+                                                 {
+                                                     "department_id":  56,
+                                                     "department_name":  "ENGLISH"
+                                                 },
+                                                 {
+                                                     "department_id":  59,
+                                                     "department_name":  "CHEMISTRY"
+                                                 },
+                                                 {
+                                                     "department_id":  54,
+                                                     "department_name":  "Accountant"
+                                                 },
+                                                 {
+                                                     "department_id":  57,
+                                                     "department_name":  "ASSAMESE"
+                                                 },
+                                                 {
+                                                     "department_id":  64,
+                                                     "department_name":  "MUSIC"
+                                                 },
+                                                 {
+                                                     "department_id":  65,
+                                                     "department_name":  "4 GATE"
+                                                 },
+                                                 {
+                                                     "department_id":  53,
+                                                     "department_name":  "Admin"
+                                                 },
+                                                 {
+                                                     "department_id":  66,
+                                                     "department_name":  "Principal"
+                                                 },
+                                                 {
+                                                     "department_id":  58,
+                                                     "department_name":  "PHYSICS"
+                                                 },
+                                                 {
+                                                     "department_id":  60,
+                                                     "department_name":  "MATHEMATICS"
+                                                 },
+                                                 {
+                                                     "department_id":  63,
+                                                     "department_name":  "ANTHROPOLOGY"
+                                                 }
+                                             ],
+                     "admit_card_exams":  [
+                                              {
+                                                  "id":  102,
+                                                  "name":  "DISTRICT LEVEL UNIT TEST II - 2026-27",
+                                                  "session":  "2026-2027"
+                                              },
+                                              {
+                                                  "id":  101,
+                                                  "name":  "HALF YEARLY EXAMINATION 2026-27",
+                                                  "session":  "2026-2027"
+                                              },
+                                              {
+                                                  "id":  100,
+                                                  "name":  "UNIT TEST-2 2026-27",
+                                                  "session":  "2026-2027"
+                                              },
+                                              {
+                                                  "id":  99,
+                                                  "name":  "PROGRAMME FOR HALF-YEARLY EXAMINATION, 2026",
+                                                  "session":  "2026-2027"
+                                              },
+                                              {
+                                                  "id":  98,
+                                                  "name":  "DISTRICT LEVEL UNIT TEST I - 2026-2027",
+                                                  "session":  "2026-2027"
+                                              },
+                                              {
+                                                  "id":  97,
+                                                  "name":  "DISTRICT LEVEL ANNUAL EXAMINATION : 2025-26",
+                                                  "session":  "2025-2026"
+                                              },
+                                              {
+                                                  "id":  92,
+                                                  "name":  "2nd Unit Test",
+                                                  "session":  "2025-2026"
+                                              },
+                                              {
+                                                  "id":  91,
+                                                  "name":  "HALF YEARLY",
+                                                  "session":  "2025-2026"
+                                              },
+                                              {
+                                                  "id":  89,
+                                                  "name":  "1st Unit Test",
+                                                  "session":  "2025-2026"
+                                              },
+                                              {
+                                                  "id":  88,
+                                                  "name":  "FINAL EXAMINATION",
+                                                  "session":  "2024-2025"
+                                              },
+                                              {
+                                                  "id":  87,
+                                                  "name":  "PRI-FINAL TEST EXAMINATION 2024-2025",
+                                                  "session":  "2024-2025"
+                                              },
+                                              {
+                                                  "id":  86,
+                                                  "name":  "HALF YEARLY",
+                                                  "session":  "2024-2025"
+                                              },
+                                              {
+                                                  "id":  85,
+                                                  "name":  "2ND UNIT TEST",
+                                                  "session":  "2024-2025"
+                                              },
+                                              {
+                                                  "id":  84,
+                                                  "name":  "1ST UNIT TEST",
+                                                  "session":  "2024-2025"
+                                              }
+                                          ]
+                 },
+    "synced_at":  "2026-12-16T21:40:04.1110290+05:30",
+    "generated_at":  "2026-12-16T21:34:36+05:30",
+    "schema_version":  1,
+    "meta":  {
+                 "tenant_id":  8,
+                 "school_name":  "Newton Academy",
+                 "tenant_name":  "Newton Academy",
+                 "url_alias":  "newton-academy",
+                 "email":  "office@newtonacademykaplabari.com",
+                 "phone":  "7002927973",
+                 "address":  "Bartala, No.1.Kaplabari, Assam 781138",
+                 "school_logo_url":  "/cms-sync/media/uploads/app_image/logo-8.png"
+             },
+    "tenant_id":  8,
+    "bundle_hash":  "17283498837f797bc0394a493accd47e4e059cbad728d704b99e104a6339b707"
+}
